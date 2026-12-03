@@ -162,7 +162,7 @@ Shows the angular dependence of the refracted beam according to Snell's law. The
 
 
 <p align="center">
-  <img src="Results/02_Refraction_Angle.png" width="500">
+  <img src="Results/02_Refraction_Angle.png" width="400">
 </p>
 
 ### 03. Fresnel Reflectance and Transmittance
@@ -173,7 +173,7 @@ The TM reflectance reaches zero at the Brewster angle, while the corresponding t
 
 
 <p align="center">
-  <img src="Results/03_Fresnel_Coefficients.png" width="500">
+  <img src="Results/03_Fresnel_Coefficients.png" width="400">
 </p>
 ## Numerical Results
 
