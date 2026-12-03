@@ -230,6 +230,11 @@ PhD Student in Photonics
 University of Tabriz
 
 **Research Interests:** Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
+## References
+
+1. Saleh, B. E. A., and Teich, M. C., *Fundamentals of Photonics*, 3rd Edition, Wiley, 2019.
+
+The theoretical formulation of Snell's law, Fresnel equations, Brewster's angle, and total internal reflection is based on standard electromagnetic optics relations presented in this reference.
 
 ## License
 
