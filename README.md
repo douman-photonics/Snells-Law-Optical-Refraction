@@ -141,10 +141,10 @@ The default simulation parameters are:
 |---|---:|
 | Incident medium | Air |
 | Transmitted medium | Glass |
-| Refractive index ($n_1$) | 1.00 |
-| Refractive index ($n_2$) | 1.50 |
-| Incident angle | $45^\circ$ |
-| Number of angular sampling points | 500 |
+| Refractive index ($$n_1$$) | $$1.00$$ |
+| Refractive index ($$n_2$$) | $$1.50$$ |
+| Incident angle | $$45^\circ$$ |
+| Number of angular sampling points | $$500$$ |
 
 ## Simulation Results
 
