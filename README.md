@@ -153,7 +153,7 @@ The default simulation parameters are:
 Visualizes the incident, reflected, and refracted rays at the dielectric interface, including the corresponding angles and refractive indices.
 
 <p align="center">
-  <img src="Results/01_Ray_Diagram.png" width="500">
+  <img src="Results/01_Ray_Diagram.png" width="400">
 </p>
 
 ### 02. Refraction Angle vs. Incident Angle
