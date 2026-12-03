@@ -137,7 +137,7 @@ $$
 
 The default simulation parameters are:
 
-| Parameter | Value |
+| $$Parameter$$ | $$Value$$ |
 |---|---:|
 | Incident medium | Air |
 | Transmitted medium | Glass |
