@@ -152,13 +152,18 @@ The default simulation parameters are:
 
 Visualizes the incident, reflected, and refracted rays at the dielectric interface, including the corresponding angles and refractive indices.
 
-![Ray Diagram](Results/01_Ray_Diagram.png)
+<p align="center">
+  <img src="Results/01_Ray_Diagram.png" width="500">
+</p>
 
 ### 02. Refraction Angle vs. Incident Angle
 
 Shows the angular dependence of the refracted beam according to Snell's law. The dashed line represents the reference condition $\theta_2=\theta_1$.
 
-![Refraction Angle](Results/02_Refraction_Angle.png)
+
+<p align="center">
+  <img src="Results/02_Refraction_Angle.png" width="500">
+</p>
 
 ### 03. Fresnel Reflectance and Transmittance
 
@@ -166,8 +171,10 @@ Presents the angular dependence of reflectance and transmittance for TE and TM p
 
 The TM reflectance reaches zero at the Brewster angle, while the corresponding transmittance reaches unity.
 
-![Fresnel Coefficients](Results/03_Fresnel_Coefficients.png)
 
+<p align="center">
+  <img src="Results/03_Fresnel_Coefficients.png" width="500">
+</p>
 ## Numerical Results
 
 For the default configuration ($n_1=1.00$, $n_2=1.50$, and $\theta_1=45^\circ$), the simulation produces:
