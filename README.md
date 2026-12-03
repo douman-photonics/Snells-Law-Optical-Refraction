@@ -175,19 +175,20 @@ The TM reflectance reaches zero at the Brewster angle, while the corresponding t
 <p align="center">
   <img src="Results/03_Fresnel_Coefficients.png" width="400">
 </p>
-## Numerical Results
+
+## Numerisal Results
 
 For the default configuration ($n_1=1.00$, $n_2=1.50$, and $\theta_1=45^\circ$), the simulation produces:
 
-| Quantity | Numerical Value |
+| $$Quantity$$ | $$Numerical\ Value$$ |
 |---|---:|
-| Refraction angle | $28.1255^\circ$ |
-| Reflection angle | $45.0000^\circ$ |
-| TE reflectance | 0.092013 |
-| TM reflectance | 0.008466 |
-| TE transmittance | 0.907987 |
-| TM transmittance | 0.991534 |
-| Brewster angle | $56.3099^\circ$ |
+| $$Refraction\ angle$$ | $$28.1255^\circ$$ |
+| $$Reflection\ angle$$ | $$45.0000^\circ$$ |
+| $$TE\ reflectance$$ | $$0.092013$$ |
+| $$TM\ reflectance$$ | $$0.008466$$ |
+| $$TE\ transmittance$$ | $$0.907987$$ |
+| $$TM\ transmittance$$ | $$0.991534$$ |
+| $$Brewster\ angle$$ | $$56.3099^\circ$$ |
 
 The energy conservation errors are approximately:
 
